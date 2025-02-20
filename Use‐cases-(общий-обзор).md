@@ -6,7 +6,7 @@
 
 ---
 
-# Use-cases (общий обзор)
+# Use-cases
 
 ## Use-cases (гость)
 
