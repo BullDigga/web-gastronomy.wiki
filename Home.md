@@ -12,6 +12,9 @@
 - [Use-cases диаграмма (диаграмма вариантов использования)](https://github.com/BullDigga/web-gastronomy/blob/main/docs/Use-cases%20diagram/Use-cases%20diagram%20%E2%80%94%20Web%20Gastronomy.png).
 - [Диаграмма классов](https://github.com/BullDigga/web-gastronomy/blob/main/docs/Class%20diagram/Class%20diagram%20%E2%80%94%20Web%20Gastronomy.png).
 - [ER-диаграмма](https://github.com/BullDigga/web-gastronomy/blob/main/docs/ER-diagram/ER-diagram%20%E2%80%94%20Web%20Gastronomy.png).
+- [Диаграммы состояний](https://github.com/BullDigga/web-gastronomy/tree/main/docs/State%20diagrams):
+    - [диаграмма состояний (User)](https://github.com/BullDigga/web-gastronomy/tree/main/docs/State%20diagrams/State%20diagram%20(User));
+    - [диаграмма состояний (Recipe)](https://github.com/BullDigga/web-gastronomy/tree/main/docs/State%20diagrams/State%20diagram%20(Recipe)).
 
 ## Use-cases
 
