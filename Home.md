@@ -3,10 +3,16 @@
 Добро пожаловать в базу знаний кулинарного проекта Web Gastronomy! Здесь я собрал всю полезную информацию, которая поможет в понимании структуры проекта.
 
 ## Содержание
-1. [Диаграммы](#Диаграммы).
-2. [Use-cases](#Use-cases).
+1. [Технологии](#Технологии).
+2. [Диаграммы](#Диаграммы).
+3. [Use-cases](#Use-cases).
 
 ---
+
+## Технологии
+- Backend — **Django**.
+- Frontend — **Django Templates**.
+- СУБД — **PostgreSQL**.
 
 ## Диаграммы
 - [Use-cases диаграмма (диаграмма вариантов использования)](https://github.com/BullDigga/web-gastronomy/blob/main/docs/Use-cases%20diagram/Use-cases%20diagram%20%E2%80%94%20Web%20Gastronomy.png).
