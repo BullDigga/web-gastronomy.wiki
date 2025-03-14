@@ -6,6 +6,8 @@
 1. [Технологии](#Технологии).
 2. [Диаграммы](#Диаграммы).
 3. [Use-cases](#Use-cases).
+4. [User-stories](#User-stories).
+5. [Дизайн](#Дизайн).
 
 ---
 
@@ -31,3 +33,11 @@
 - [Use-cases диаграмма (диаграмма вариантов использования)](https://github.com/BullDigga/web-gastronomy/blob/main/docs/Use-cases%20diagram/Use-cases%20diagram%20%E2%80%94%20Web%20Gastronomy.png).
 - [Общий обзор use-cases](https://github.com/BullDigga/web-gastronomy/wiki/Use%E2%80%90cases-(%D0%BE%D0%B1%D1%89%D0%B8%D0%B9-%D0%BE%D0%B1%D0%B7%D0%BE%D1%80)).
 - [Подробное описание use-cases](https://github.com/BullDigga/web-gastronomy/wiki/Use%E2%80%90cases-(%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5)).
+
+## User-stories
+- [Общий обзор User-stories](https://github.com/BullDigga/web-gastronomy/wiki/User%E2%80%90stories-(%D0%BE%D0%B1%D1%89%D0%B8%D0%B9-%D0%BE%D0%B1%D0%B7%D0%BE%D1%80)).
+- [User-stories с критериями приёмки](https://github.com/BullDigga/web-gastronomy/wiki/User%E2%80%90stories-(%D1%81-%D0%BA%D1%80%D0%B8%D1%82%D0%B5%D1%80%D0%B8%D1%8F%D0%BC%D0%B8-%D0%BF%D1%80%D0%B8%D1%91%D0%BC%D0%BA%D0%B8)).
+
+## Дизайн
+
+- [Figma-макеты страниц](https://www.figma.com/design/twG4lFWH4CsC8VAq04ufy2/Web-Gastronomy?m=auto&t=WdBVZsw8pT6qGMLZ-6).
